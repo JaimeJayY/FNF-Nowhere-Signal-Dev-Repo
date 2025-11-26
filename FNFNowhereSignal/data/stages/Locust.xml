@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/locust/" name="Locust">
+	<boyfriend/>
+	<girlfriend/>
+	<sprite type="none" sprite="wall" name="sprite_3" scale="1.5"/>
+	<dad scalex="0.997232936528717" x="288.601517105502" scaley="0.98998587518588" y="97.0449476376264"/>
+</stage>
