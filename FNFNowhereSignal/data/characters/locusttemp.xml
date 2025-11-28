@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character y="50" sprite="locustempt1" scale="0.25" camx="-850" camy="-1800">
+	<anim name="idle" anim="IDLE" x="3301.33" y="6664"/>
+</character>

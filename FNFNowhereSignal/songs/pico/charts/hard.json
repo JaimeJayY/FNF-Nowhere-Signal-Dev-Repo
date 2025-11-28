@@ -46,6 +46,7 @@
 			"name": "Camera Movement"
 		}
 	],
+	"codenameChart": true,
 	"strumLines": [
 		{
 			"keyCount": 4,
@@ -966,7 +967,7 @@
 				}
 			],
 			"characters": [
-				"dad"
+				"locusttemp"
 			],
 			"type": 0,
 			"visible": false,
@@ -2033,7 +2034,7 @@
 				}
 			],
 			"visible": true,
-			"strumSpacing": 1.5,
+			"strumSpacing": 1.4,
 			"strumPos": [
 				0,
 				50
@@ -2041,14 +2042,13 @@
 			"position": "boyfriend",
 			"strumScale": 0.8,
 			"vocalsSuffix": "",
-			"strumLinePos": 0.57,
+			"strumLinePos": 0.65,
 			"type": 1,
 			"characters": [
 				"bf"
 			]
 		}
 	],
-	"codenameChart": true,
 	"scrollSpeed": 3,
 	"chartVersion": "1.6.0",
 	"stage": "Locust",
